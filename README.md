@@ -103,4 +103,4 @@ The simulation demonstrates passenger entry and exit counting, LCD display updat
 
 Simulation Diagram
 
-"Smart Passenger Monitoring System" (simulation.png-.png)
+![Smart Passenger Monitoring System](simulation.png-.png)
