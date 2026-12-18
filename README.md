@@ -95,3 +95,12 @@ Project: Smart Passenger Monitoring System
 📜 License
 
 This project is intended for educational and academic purposes.
+🔌 Project Simulation
+
+The Smart Passenger Monitoring System circuit was designed and simulated using the Wokwi Arduino Simulator.
+
+The simulation demonstrates passenger entry and exit counting, LCD display updates, LED occupancy indications, and buzzer alerts.
+
+Simulation Diagram
+
+"Smart Passenger Monitoring System" (simulation.png-.png)
